@@ -2,13 +2,13 @@
       document.getElementById('year').textContent = new Date().getFullYear();
       (function () {
           // ✅ Set your window (MM-DD). END is inclusive.
-          const START = "12-01";
-          const END = "01-01";
+          const START = "2026-12-01";
+          const END = "2027-01-01";
 
-          function inWindowLocal(startMd, endMd) {
+          function inWindowLocal(startYmd, endYmd) {
               const now = new Date();
-              const start = new Date(startMd + "T00:00:00");
-              const end = new Date(endMd + "T23:59:59");
+              const start = new Date(startYmd + "T00:00:00");
+              const end = new Date(endYmd + "T23:59:59");
               return now >= start && now <= end;
           }
 
